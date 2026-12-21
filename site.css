@@ -172,3 +172,9 @@ h2{font-size:1.85rem}.result{padding:22px}.trace{width:49%;right:-6%;top:6%}
  .hero .btn{font-size:.91rem;padding:0 14px}
 }
 @media(max-width:365px){.hero .btn{padding:0 10px;font-size:.855rem}}
+
+@media (max-width:950px){.actions{gap:16px}.social{padding-left:12px;gap:7px}}
+@media (min-width:681px) and (max-width:740px){.actions{gap:12px}.social{padding-left:9px;gap:4px}}
+@media (max-width:400px){.actions{gap:12px}.social{padding-left:9px;gap:4px}}
+@media (max-width:365px){.actions{gap:8px}.social{padding-left:0;gap:2px}}
+@media (max-width:330px){.actions{flex-wrap:wrap;gap:6px}.social a{width:29px}}
